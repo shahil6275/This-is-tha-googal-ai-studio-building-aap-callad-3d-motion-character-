@@ -1,0 +1,6 @@
+{
+  "name": "Budgetbazar",
+  "description": "Premium storefront with interactive 3D style figurine showcase, powered by Firebase and Firestore, featuring secure Google Sign-in, item search, detailed views, shopping bag management, and interactive carousel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
